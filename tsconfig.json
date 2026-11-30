@@ -1,10 +1,11 @@
 {
   "compilerOptions": {
+    "strict": true,
     "lib": ["ES2015"],
     "esModuleInterop": true,
     "declaration": true,
     "declarationDir": "./dist",
-    "rootDir":"."
+    "rootDir": "."
   },
   "include": ["./src/**/*"]
 }
