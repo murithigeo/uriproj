@@ -33,8 +33,8 @@
     "prepublish": "npm run build"
   },
   "devDependencies": {
-    "proj4": "^2.23.0",
     "@types/node": "^25.2.0",
+    "proj4": "^2.23.1",
     "tsdown": "^0.23.7",
     "typescript": "^5.9.3",
     "vitest": "^4.1.4"
